@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Dharun P K 👋
 
-<!--
-**dharunpk-25/dharunpk-25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Electronics and Communication Engineering (ECE) Student.
 
-Here are some ideas to get you started:
+I'm a passionate learner interested in technology, programming, electronics, and web development. I enjoy exploring new technologies, developing my skills, and building creative projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🎓 Pursuing Electronics and Communication Engineering.
+- 💻 Interested in Web Development.
+- 🌱 Currently learning and improving my programming skills.
+- ⚡ Interested in Electronics and Innovation.
+- 🎯 Goal: To become a skilled developer and build innovative solutions.
+
+## 💻 Technical Skills
+- C
+- C++
+- Python
+- HTML
+- CSS
+
+## 📚 Currently Exploring
+- Front-End Web Development
+- Digital Technologies
+- Electronics Projects
+- New Programming Concepts
+
+## 🤝 Connect With Me
+
+🔗 **LinkedIn:** [Dharun P K](https://www.linkedin.com/in/dharun2514/)
+
+---
+
+⭐ *Always Learning | Always Growing | Always Building*
