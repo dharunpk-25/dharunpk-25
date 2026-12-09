@@ -27,6 +27,7 @@ I'm a passionate learner interested in technology, programming, electronics, and
 ## 🤝 Connect With Me
 
 🔗 **LinkedIn:** [Dharun P K](https://www.linkedin.com/in/dharun2514/)
+🔗 **Portfolio:** [Dharun P K](https://dharun-digital-journey.lovable.app/)
 
 ---
 
